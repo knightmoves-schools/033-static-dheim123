@@ -1,10 +1,10 @@
-﻿namespace knightmoves;
+namespace knightmoves;
 
-public class Account {
+public class Account 
 {
     public static string Name;
 
-    static AccountManager()
+    static Account()
     {
         Name = "Main Account";
     }
